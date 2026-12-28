@@ -1,10 +1,19 @@
 ## Hi there 👋
+# Hi, I am Malak Ahmad Taleb Ahmad
 
-<!--
-**m-7lk/m-7lk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Irbid National University (expected 2027), completing field training in Software Engineering and Applied AI. I build backend services and web applications using Python, FastAPI, and SQL.
 
-Here are some ideas to get you started:
+## Projects
+- **VaultShare** (`https://github.com/m-7lk/vaultshare`): Encrypted, expiring one-time notes API built with FastAPI, SQLAlchemy, and PostgreSQL/Neon (`v1.0.2`).
+- **SecureLog AI** (`https://github.com/m-7lk/securelog-ai`): Applied AI and secure workflow repository from field training.
+- **DevInsight Tasks** (`https://github.com/m-7lk/devinsight-tasks`): Field training tasks and engineering documentation repository.
 
+## Skills
+Python, FastAPI, SQL (SQLite, PostgreSQL), SQLAlchemy, Git, GitHub, pytest
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/malak-ahmad-taleb/
+- Portfolio: https://m-7lk.github.io
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
