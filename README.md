@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I am Malak Ahmad Taleb Ahmad
 
 Software Engineering student at Irbid National University (expected 2027), completing field training in Software Engineering and Applied AI. I build backend services and web applications using Python, FastAPI, and SQL.
