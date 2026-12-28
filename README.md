@@ -4,9 +4,9 @@
 Software Engineering student at Irbid National University (expected 2027), completing field training in Software Engineering and Applied AI. I build backend services and web applications using Python, FastAPI, and SQL.
 
 ## Projects
-- **VaultShare** (`https://github.com/m-7lk/vaultshare`): Encrypted, expiring one-time notes API built with FastAPI, SQLAlchemy, and PostgreSQL/Neon (`v1.0.2`).
-- **SecureLog AI** (`https://github.com/m-7lk/securelog-ai`): Applied AI and secure workflow repository from field training.
-- **DevInsight Tasks** (`https://github.com/m-7lk/devinsight-tasks`): Field training tasks and engineering documentation repository.
+- [VaultShare](https://github.com/m-7lk/vaultshare): Encrypted, expiring one-time notes API built with FastAPI, SQLAlchemy, and PostgreSQL/Neon (v1.0.2).
+- [SecureLog AI](https://github.com/m-7lk/securelog-ai): Applied AI and secure workflow repository from field training.
+- [DevInsight Tasks](https://github.com/m-7lk/devinsight-tasks): Field training tasks and engineering documentation repository.
 
 ## Skills
 Python, FastAPI, SQL (SQLite, PostgreSQL), SQLAlchemy, Git, GitHub, pytest
